@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elitzer Entertainment Studio</title>
+<meta name="description" content="Elitzer Entertainment Studio, makers of Pressure Point: Idle Submarine RPG.">
+<style>
+:root { --deep: #04121f; --sea: #0a2a44; --glow: #3fd0ff; --gold: #ffc94d; --text: #e6f2fb; --muted: #8fb0c8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: radial-gradient(ellipse at 50% -10%, #12507a 0%, var(--sea) 35%, var(--deep) 80%); min-height: 100vh; line-height: 1.6; }
+a { color: var(--glow); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+header { padding: 28px 0 0; display: flex; align-items: center; gap: 12px; }
+.mark { width: 42px; height: 42px; border-radius: 50%; background: #e8685a; display: grid; place-items: center; font-weight: 800; color: #1a0d0b; font-size: 22px; }
+.studio { font-weight: 700; letter-spacing: 0.04em; }
+.studio small { display: block; font-weight: 500; color: var(--muted); letter-spacing: 0.12em; font-size: 11px; text-transform: uppercase; }
+.hero { text-align: center; padding: 64px 0 40px; position: relative; }
+.sonar { position: relative; width: 150px; height: 150px; margin: 0 auto 28px; }
+.sonar span { position: absolute; inset: 0; border: 2px solid var(--glow); border-radius: 50%; opacity: 0; animation: ping 3s ease-out infinite; }
+.sonar span:nth-child(2) { animation-delay: 1s; }
+.sonar span:nth-child(3) { animation-delay: 2s; }
+.sonar b { position: absolute; inset: 62px; background: var(--glow); border-radius: 50%; box-shadow: 0 0 24px var(--glow); }
+@keyframes ping { 0% { transform: scale(0.2); opacity: 0.9; } 100% { transform: scale(1); opacity: 0; } }
+h1 { font-size: clamp(32px, 7vw, 56px); line-height: 1.05; margin: 0 0 10px; letter-spacing: 0.02em; }
+h1 em { font-style: normal; color: var(--gold); }
+.tag { display: inline-block; background: rgba(255, 201, 77, 0.12); color: var(--gold); border: 1px solid rgba(255, 201, 77, 0.4); border-radius: 999px; padding: 4px 14px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; }
+.lead { color: var(--muted); font-size: 18px; max-width: 600px; margin: 22px auto 30px; }
+.play { display: inline-block; background: var(--gold); color: #1d1300; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 12px; box-shadow: 0 6px 24px rgba(255, 201, 77, 0.25); }
+.play:hover { filter: brightness(1.08); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 20px 0 50px; }
+.card { background: rgba(10, 42, 68, 0.6); border: 1px solid rgba(63, 208, 255, 0.18); border-radius: 14px; padding: 18px 20px; }
+.card h2 { font-size: 17px; margin: 0 0 6px; color: var(--glow); }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+footer { border-top: 1px solid rgba(143, 176, 200, 0.2); padding: 22px 0 36px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="mark">E</div>
+<div class="studio">Elitzer Entertainment Studio<small>Independent game studio &middot; Qu&eacute;bec, Canada</small></div>
+</header>
+
+<section class="hero">
+<div class="sonar"><span></span><span></span><span></span><b></b></div>
+<span class="tag">Idle Submarine RPG</span>
+<h1>Pressure <em>Point</em></h1>
+<p class="lead">Dive into an idle RPG about submarines. Team up with friends and other players to fight fleets, battleships and even the Kraken. Upgrade your gear, recruit a crew and climb the depths.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.ElitzerEntertainmentStudio.PressurePointIdleSubmarineRPG">Get it on Google Play</a>
+</section>
+
+<section class="grid">
+<div class="card"><h2>Fight the deep</h2><p>Waves of enemy boats, boss battles and the Kraken itself, all while you play or while you are away.</p></div>
+<div class="card"><h2>Hunt in a Wolfpack</h2><p>Join friends or players of similar power to take down a giant battlecruiser and share the loot.</p></div>
+<div class="card"><h2>Clans and guild wars</h2><p>Build a clan, chat, earn guild tokens and face other clans in week-long wars.</p></div>
+<div class="card"><h2>Gear and crew</h2><p>Fourteen rarities of equipment, from Wood to Ultimate, and a crew of officers, sonar techs and engineers.</p></div>
+<div class="card"><h2>16 languages</h2><p>English, Espa&ntilde;ol, Fran&ccedil;ais, Deutsch, Portugu&ecirc;s, Italiano, Русский, 中文, 日本語, 한국어, Tagalog, Bahasa Indonesia, Ti&#7871;ng Vi&#7879;t, T&uuml;rk&ccedil;e, Polski and Nederlands.</p></div>
+<div class="card"><h2>Contact</h2><p>Questions, bugs or ideas? Write to <a href="mailto:elitzerentertainmentstudio@gmail.com">elitzerentertainmentstudio@gmail.com</a>.</p></div>
+</section>
+
+<footer>
+<span>&copy; 2026 Elitzer Entertainment Studio</span>
+<nav>
+<a href="https://claude.ai/artifact/SxWpFGELQg9E1nqq95RWLi">Privacy policy</a>
+<a href="mailto:elitzerentertainmentstudio@gmail.com">Contact</a>
+<a href="/app-ads.txt">app-ads.txt</a>
+</nav>
+</footer>
+</div>
+</body>
+</html>
